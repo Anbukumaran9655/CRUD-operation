@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CRUD Operations</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>CRUD Operations</h1>
+
+        <h2>User Management System</h2>
+
+        <!-- Create Form -->
+        <form id="createForm">
+
+            <input type="text"
+                   id="name"
+                   placeholder="Enter Name"
+                   required>
+
+            <input type="email"
+                   id="email"
+                   placeholder="Enter Email"
+                   required>
+
+            <button type="submit">Add User</button>
+
+        </form>
+
+        <!-- Update Form -->
+        <form id="updateForm" hidden>
+
+            <input type="hidden" id="updateId">
+
+            <input type="text"
+                   id="updateName"
+                   placeholder="Enter Name"
+                   required>
+
+            <input type="email"
+                   id="updateEmail"
+                   placeholder="Enter Email"
+                   required>
+
+            <button type="submit">Update User</button>
+
+            <button type="button" id="cancelUpdate">
+                Cancel
+            </button>
+
+        </form>
+
+        <!-- Read Data Table -->
+        <table>
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="tableData">
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
